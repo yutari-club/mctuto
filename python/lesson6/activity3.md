@@ -23,6 +23,17 @@ agent.detect(AgentDetection.BLOCK, DIRECTION) and not agent.detect(AgentDetectio
 ```
 
 ### ~ tutorialhint
+**コマンドの意味**(いみ)<br>
+`agent.detect(AgentDetection.BLOCK, 方向(ほうこう))` … 指定(してい)した方向(ほうこう)にブロックがあるかを調(しら)べるよ。<br>
+`条件(じょうけん)A and 条件(じょうけん)B` … AもBも `True` のときに `True` になるよ。<br>
+`条件(じょうけん)A and not 条件(じょうけん)B` … Aが `True` で、Bが `False` のときに `True` になるよ。<br>
+`agent.move(方向(ほうこう), 数(かず))` … エージェントを指定(してい)した方向(ほうこう)に、指定(してい)した数(かず)だけ動(うご)かすよ。
+
+**使**(つか)**う方向**(ほうこう)**の名前**(なまえ)（`DIRECTION` の部分(ぶぶん)に入(い)れるよ）
+- `FORWARD` … 前(まえ)
+- `LEFT` … 左(ひだり)
+- `RIGHT` … 右(みぎ)
+
 複数(ふくすう)の条件(じょうけん)を一緒(いっしょ)に使(つか)うときは、**and**や**and not**を使(つか)って複数(ふくすう)の状態(じょうたい)をチェックできるよ。 
 
 ```template
