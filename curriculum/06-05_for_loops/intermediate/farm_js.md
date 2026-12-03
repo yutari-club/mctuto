@@ -52,7 +52,7 @@ player.onChat("farm", function () {
 ```
 
 ## ステップ 6
-``||agent:エージェント移動||`` **後ろ** コードの後に、``||agent: エージェント||`` が **右に4歩** 移動するようにコードを書きます。
+``||agent:エージェント移動(いどう)||`` **後ろ** コードの後に、``||agent: エージェント||`` が **右に4歩** 移動するようにコードを書きます。
 
 ```javascript
 player.onChat("farm", function () { 
@@ -65,7 +65,7 @@ player.onChat("farm", function () {
 ```
 
 ## ステップ 7
-``||loops:for||`` ループを作って、**7回** 繰り返すようにします。これを最初の ``||loops:for||`` ループの中に置きますが、``||agent:移動||`` 後ろコードの上に置きます。
+``||loops:for||`` ループを作って、**7回** 繰り返すようにします。これを最初の ``||loops:for||`` ループの中に置きますが、``||agent:移動(いどう)||`` 後ろコードの上に置きます。
 
 ```javascript
 player.onChat("farm", function () { 
@@ -97,7 +97,7 @@ player.onChat("farm", function () {
 ```
 
 ## ステップ 9
-``||agent:エージェント耕す||`` の後に、``||agent:エージェント||`` が **前に1歩** 移動するようにコードを書きます。
+``||agent:エージェント耕(たがや)す||`` の後に、``||agent:エージェント||`` が **前に1歩** 移動するようにコードを書きます。
 
 ```javascript
 player.onChat("farm", function () { 
@@ -114,7 +114,7 @@ player.onChat("farm", function () {
 ```
 
 ## ステップ 10
-``||agent:エージェント移動||`` 前の後に、``||agent:エージェント||`` が下に置くようにコードを書きます。
+``||agent:エージェント移動(いどう)||`` 前の後に、``||agent:エージェント||`` が下に置くようにコードを書きます。
 
 ```javascript
 player.onChat("farm", function () { 

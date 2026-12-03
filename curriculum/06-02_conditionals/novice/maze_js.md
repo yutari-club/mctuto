@@ -12,7 +12,7 @@ if (agent.detect(AgentDetection.Block, FORWARD)) {
 
 ## ステップ 2
 
-``||logic: if-statement||`` に ``||でなければ||`` 文を追加し、その中に ``||agent:移動させる||`` **forward by 1** の指示を含めます。
+``||logic: if-statement||`` に ``||でなければ||`` 文を追加し、その中に ``||agent:移動(いどう)させる||`` **forward by 1** の指示を含めます。
 
 **NOTE:** 完全な文は ``||logic: if else||`` 文になります。
 

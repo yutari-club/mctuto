@@ -34,7 +34,7 @@ player.onChat("side1", function () {
 
 ## ステップ 4
 
-エージェントが **5** で ``||agent:move forward||``、``||agent:agent turn||`` **right**、そして再び ``||agent:移動させる||`` **forward by 5** するようにコードを書きます。
+エージェントが **5** で ``||agent:move forward||``、``||agent:agent turn||`` **right**、そして再び ``||agent:移動(いどう)させる||`` **forward by 5** するようにコードを書きます。
 
 ```javascript
 player.onChat("side1", function () { 
@@ -65,7 +65,7 @@ player.onChat("side1", function () {
 
 ## ステップ 6
 
-エージェントが ``||agent:turn||`` **left**、``||agent:移動させる||`` **forward by 2**、そして再び ``||agent:turn||`` **left** するようにコードを書きます。
+エージェントが ``||agent:turn||`` **left**、``||agent:移動(いどう)させる||`` **forward by 2**、そして再び ``||agent:turn||`` **left** するようにコードを書きます。
 
 ```javascript
 player.onChat("side1", function () { 
@@ -95,7 +95,7 @@ player.onChat("side2", function () {
 
 ## ステップ 8
 
-エージェントが ``||agent:移動させる||`` **forward by 7** し、次に ``||agent:turn||`` **left** するようにコードを書きます。
+エージェントが ``||agent:移動(いどう)させる||`` **forward by 7** し、次に ``||agent:turn||`` **left** するようにコードを書きます。
 
 ```javascript
 player.onChat("side2", function () { 
@@ -107,7 +107,7 @@ player.onChat("side2", function () {
 
 ## ステップ 9
 
-エージェントが ``||agent:移動させる||`` **forward by 5** し、次に ``||agent:turn||`` **right** するようにコードを書きます。
+エージェントが ``||agent:移動(いどう)させる||`` **forward by 5** し、次に ``||agent:turn||`` **right** するようにコードを書きます。
 
 ```javascript
 player.onChat("side2", function () { 
@@ -121,7 +121,7 @@ player.onChat("side2", function () {
 
 ## ステップ 10
 
-最後に、エージェントが ``||agent:移動させる||`` **forward by 3** するようにコードを書きます。
+最後に、エージェントが ``||agent:移動(いどう)させる||`` **forward by 3** するようにコードを書きます。
 
 ```javascript
 player.onChat("side2", function () { 

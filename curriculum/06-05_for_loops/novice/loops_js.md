@@ -1,7 +1,7 @@
 # ループ: Javascript
 
 ## ステップ 1
-``||player:○○が使われた時||`` イベントをコードで書いて、**骨**に設定しましょう。
+``||player:○○が使(つか)われた時(とき)||`` イベントをコードで書いて、**骨**に設定しましょう。
 
 ```javascript
 player.onItemInteracted(BONE, function () { 
@@ -10,7 +10,7 @@ player.onItemInteracted(BONE, function () {
 ```
 
 ## ステップ 2
-``||player:○○が使われた時||`` イベントの中に、**6** 回繰り返す ``||loops:for||`` ループをコードで書きましょう。
+``||player:○○が使(つか)われた時(とき)||`` イベントの中に、**6** 回繰り返す ``||loops:for||`` ループをコードで書きましょう。
 
 ```javascript
 player.onItemInteracted(BONE, function () { 
@@ -32,7 +32,7 @@ player.onItemInteracted(BONE, function () {
 ```
 
 ## ステップ 4
-**骨** ``||player:○○が使われた時||`` の中に、**4** 回繰り返す別の ``||loops:for||`` ループをコードで書きましょう。
+**骨** ``||player:○○が使(つか)われた時(とき)||`` の中に、**4** 回繰り返す別の ``||loops:for||`` ループをコードで書きましょう。
 
 ```javascript
 player.onItemInteracted(BONE, function () { 

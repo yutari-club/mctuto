@@ -24,7 +24,7 @@ player.onChat("pyramid", function (size)){
 
 ## ステップ 3
 
-``||logic:もし||`` 文の中で、エージェントが **sandstone** の ``||agent:スロットに設定させる||`` を **size** 変数に **size** を掛けた値にするようにコードを書きましょう スロット1に。
+``||logic:もし||`` 文の中で、エージェントが **sandstone** の ``||agent:スロットに設定(せってい)させる||`` を **size** 変数に **size** を掛けた値にするようにコードを書きましょう スロット1に。
 
 ```javascript
 player.onChat("pyramid", function (size){ 

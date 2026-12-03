@@ -29,7 +29,7 @@ player.onChat("snowball", function () {
 ```
 
 ## ステップ 2
-用意されている **carrot** ``||player:チャットコマンド||``の名前を **torches** に変更します。``||agent:スロットに設定させる||`` を **Torch** に変更し、数を **32** 個、スロット **1** に設定します。
+用意されている **carrot** ``||player:チャットコマンド||``の名前を **torches** に変更します。``||agent:スロットに設定(せってい)させる||`` を **Torch** に変更し、数を **32** 個、スロット **1** に設定します。
 
 ```javascript
 player.onChat("torches", function () {
@@ -57,7 +57,7 @@ player.onChat("torches", function () {
 ```
 
 ## ステップ 4
-blaze rod が ``||player:○○が使われた時||`` されたときのコードを変更して、3つの ``||player:チャットコマンド||`` **carrot**、**chicken**、**snowball** すべてが **carrot** チャットコマンドの代わりに **torches** ``||player:on chat|`` コマンドを実行するようにしましょう。
+blaze rod が ``||player:○○が使(つか)われた時(とき)||`` されたときのコードを変更して、3つの ``||player:チャットコマンド||`` **carrot**、**chicken**、**snowball** すべてが **carrot** チャットコマンドの代わりに **torches** ``||player:on chat|`` コマンドを実行するようにしましょう。
 
 ```javascript
 player.onItemInteracted(BLAZE_ROD, function () { 

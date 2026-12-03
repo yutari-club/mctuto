@@ -29,7 +29,7 @@ player.onChat("fd", function () {
 
 ## ステップ 4
 
-``||player:チャットコマンド||`` **fd** コマンドの中で、エージェントが ``||agent:移動させる||`` するようにコードを書いて、**forward by 5** に設定しましょう。
+``||player:チャットコマンド||`` **fd** コマンドの中で、エージェントが ``||agent:移動(いどう)させる||`` するようにコードを書いて、**forward by 5** に設定しましょう。
 
 ```javascript
 player.onChat("fd", function () {
