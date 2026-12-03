@@ -29,7 +29,7 @@ agent.detect(AgentDetection.BLOCK, DIRECTION) and not agent.detect(AgentDetectio
 `条件A and not 条件B` … Aが `True` で、Bが `False` のときに `True` になるよ。<br>
 `agent.move(方向, 数)` … エージェントを指定した方向に、指定した数だけ動かすよ。
 
-**使****う方向****の名前**（`DIRECTION` の部分に入れるよ）
+**使う方向の名前**（`DIRECTION` の部分に入れるよ）
 - `FORWARD` … 前
 - `LEFT` … 左
 - `RIGHT` … 右

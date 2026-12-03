@@ -25,7 +25,7 @@ agent.detect(AgentDetection.BLOCK, LEFT)
 `agent.move(方向, 数)` … エージェントを指定した方向に、指定した数だけ動かすよ。<br>
 `for i in range(回数):` … その下の字下げしたコードを、回数だけくり返すよ。
 
-**使****う方向****の名前**
+**使う方向の名前**
 - `LEFT` … 左
 - `FORWARD` … 前
 
@@ -33,7 +33,7 @@ agent.detect(AgentDetection.BLOCK, LEFT)
 **パート 2:** エージェントの左側にブロックが**ない**ときに動くようにコードを編集しよう。<br>
 条件の前に**not**演算子を追加してやってみよう。 
 ### ~ tutorialhint
-**記号****の意味**<br>
+**記号の意味**<br>
 `not 条件` … 条件の `True` と `False` を反対にするよ。「〜がない」ときに使えるよ。
 
 ## ステップ 3

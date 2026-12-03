@@ -28,11 +28,11 @@ agent.inspect(AgentInspection.BLOCK, FORWARD)
 `agent.turn(向き)` … エージェントの向きを変えるよ。<br>
 `agent.move(方向, 数)` … エージェントを指定した方向に、指定した数だけ動かすよ。
 
-**使****うブロックの名前**
+**使うブロックの名前**
 - `BLUE_GLAZED_TERRACOTTA` … 青色の彩釉テラコッタ（変数 `left`）
 - `PINK_GLAZED_TERRACOTTA` … 桃色の彩釉テラコッタ（変数 `right`）
 
-**使****う向****きの名前**
+**使う向きの名前**
 - `LEFT_TURN` … 左に回る
 - `RIGHT_TURN` … 右に回る
 

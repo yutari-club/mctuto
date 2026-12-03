@@ -38,7 +38,7 @@ while True:
 `diamond += 1` … 変数 `diamond` の値を1増やすよ。<br>
 `for i in range(diamond):` … 変数 `diamond` の数だけくり返すよ。
 
-**使****う名前**
+**使う名前**
 - `DIAMOND_BLOCK` … ダイヤモンドブロック
 - `DOWN` … 下
 

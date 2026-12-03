@@ -42,7 +42,7 @@ blocks.test_for_block(BLOCK_NAME, pos(0, 0, 0))
 `while True:` … その下の字下げしたコードをずっとくり返すよ。<br>
 `agent.move(方向, 数)` … エージェントを指定した方向に、指定した数だけ動かすよ。
 
-**使****う名前**
+**使う名前**
 - `LIGHT_BLUE_CONCRETE` … 空色のコンクリート
 - `RED_CONCRETE` … 赤色のコンクリート
 - `LEFT` … 左
@@ -70,7 +70,7 @@ positions.add(agent.get_position(), pos(0, 0, 0))
 `blocks.place(ブロック, 位置)` … 指定した位置にブロックを置くよ。<br>
 `loops.pause(100)` … 指定した時間だけ待つよ（1000で1秒）。
 
-**使****う名前**
+**使う名前**
 - `FIREWORKS_ROCKET` … ロケット花火
 - `AIR` … 空気（ブロックを消すときに使うよ）
 - `GOLD_BLOCK` … 金ブロック
@@ -101,7 +101,7 @@ global score
 `gameplay.title(mobs.target(NEAREST_PLAYER), "タイトル", "サブタイトル")` … 一番近いプレイヤーの画面に、大きな文字を表示するよ。<br>
 `mobs.spawn(LIGHTNING_BOLT, agent.get_position())` … エージェントの位置に雷を落とすよ。
 
-**使****う名前**
+**使う名前**
 - `NEAREST_PLAYER` … 一番近いプレイヤー（@p）
 - `LIGHTNING_BOLT` … ライトニング ボルト（雷）
 

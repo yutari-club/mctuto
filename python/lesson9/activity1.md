@@ -28,7 +28,7 @@ while True:
 `while True:` … その下の字下げしたコードをずっとくり返すよ。<br>
 `agent.move(方向, 数)` … エージェントを指定した方向に、指定した数だけ動かすよ。
 
-**使****う名前**
+**使う名前**
 - `LIGHT_BLUE_CONCRETE` … 空色のコンクリート
 - `RED_CONCRETE` … 赤色のコンクリート
 - `LEFT` … 左

@@ -35,6 +35,6 @@ while True:
 `agent.destroy(方向)` … 指定した方向のブロックを壊すよ。<br>
 `agent.move(方向, 数)` … エージェントを指定した方向に、指定した数だけ動かすよ。
 
-**使****う名前**
+**使う名前**
 - `MELON_BLOCK` … スイカ
 - `FORWARD` … 前

@@ -19,7 +19,7 @@ while True:
 `agent.detect(AgentDetection.REDSTONE, 方向)` … 指定した方向にレッドストーンダストがあるかを調べるよ。<br>
 `agent.move(方向, 数)` … エージェントを指定した方向に、指定した数だけ動かすよ。
 
-**使****う名前**
+**使う名前**
 - `AgentDetection.REDSTONE` … レッドストーンを調べる
 - `FORWARD` … 前
 
@@ -29,7 +29,7 @@ while True:
 **コマンドの意味**<br>
 `agent.place(方向)` … エージェントが持っているブロックを、指定した方向に置くよ。
 
-**使****う方向****の名前**
+**使う方向の名前**
 - `RIGHT` … 右
 - `UP` … 上
 - `DOWN` … 下

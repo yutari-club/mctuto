@@ -30,7 +30,7 @@ agent.inspect(AgentInspection.BLOCK, DIRECTION) == BLOCK_TYPE
 `agent.collect_all()` … エージェントのまわりにあるアイテムを全部拾うよ。<br>
 `def 名前():` … 関数を作るよ。`名前()` で呼び出せるよ。
 
-**使****う名前**
+**使う名前**
 - `STONE` … 石
 - `FORWARD` … 前
 
@@ -47,7 +47,7 @@ agent.inspect(AgentInspection.BLOCK, DIRECTION) == BLOCK_TYPE
 `agent.till(方向)` … 指定した方向の地面を耕すよ。<br>
 `agent.place(方向)` … エージェントが持っているものを、指定した方向に置くよ。
 
-**使****う名前**
+**使う名前**
 - `GRASS` … 草ブロック
 - `BACK` … 後ろ
 
